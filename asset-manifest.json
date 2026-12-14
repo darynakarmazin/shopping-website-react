@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/shopping-website-react/static/css/main.03de9cae.css",
-    "main.js": "/shopping-website-react/static/js/main.09724d17.js",
+    "main.css": "/shopping-website-react/static/css/main.17ebba22.css",
+    "main.js": "/shopping-website-react/static/js/main.c4ddb14e.js",
     "static/media/header-img.jpg": "/shopping-website-react/static/media/header-img.3266b145a803ea6064bc.jpg",
     "static/media/cat-03.jpg": "/shopping-website-react/static/media/cat-03.eb55f780a8fbbaf39b98.jpg",
     "static/media/cat-01.jpg": "/shopping-website-react/static/media/cat-01.c4e2270f3eab9f7477cf.jpg",
@@ -12,11 +12,11 @@
     "index.html": "/shopping-website-react/index.html",
     "static/media/arrow.svg": "/shopping-website-react/static/media/arrow.9d4f9d5e31a0e0b90396898109d19746.svg",
     "static/media/decor-yellow.svg": "/shopping-website-react/static/media/decor-yellow.a14a51327547871fd595.svg",
-    "main.03de9cae.css.map": "/shopping-website-react/static/css/main.03de9cae.css.map",
-    "main.09724d17.js.map": "/shopping-website-react/static/js/main.09724d17.js.map"
+    "main.17ebba22.css.map": "/shopping-website-react/static/css/main.17ebba22.css.map",
+    "main.c4ddb14e.js.map": "/shopping-website-react/static/js/main.c4ddb14e.js.map"
   },
   "entrypoints": [
-    "static/css/main.03de9cae.css",
-    "static/js/main.09724d17.js"
+    "static/css/main.17ebba22.css",
+    "static/js/main.c4ddb14e.js"
   ]
 }
